@@ -1,0 +1,46 @@
+table EventWindows
+	partition EventWindows = m
+		mode: import
+		source =
+			let
+				ProjectRoot = "C:/Users/ramir/Documents/Testing Projects/data/processed/movie_sentiment",
+				Source = Csv.Document(File.Contents(ProjectRoot & "/data/EventWindows.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+			in
+				Promoted
+	column title
+		dataType: string
+		sourceColumn: title
+		summarizeBy: none
+	column studio
+		dataType: string
+		sourceColumn: studio
+		summarizeBy: none
+	column event_date
+		dataType: dateTime
+		sourceColumn: event_date
+		summarizeBy: none
+	column pre_start_date
+		dataType: dateTime
+		sourceColumn: pre_start_date
+		summarizeBy: none
+	column pre_end_date
+		dataType: dateTime
+		sourceColumn: pre_end_date
+		summarizeBy: none
+	column post_start_date
+		dataType: dateTime
+		sourceColumn: post_start_date
+		summarizeBy: none
+	column post_end_date
+		dataType: dateTime
+		sourceColumn: post_end_date
+		summarizeBy: none
+	column estimation_start
+		dataType: dateTime
+		sourceColumn: estimation_start
+		summarizeBy: none
+	column estimation_end
+		dataType: dateTime
+		sourceColumn: estimation_end
+		summarizeBy: none

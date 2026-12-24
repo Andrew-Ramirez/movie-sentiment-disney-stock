@@ -1,0 +1,26 @@
+table MovieCAR
+	partition MovieCAR = m
+		mode: import
+		source =
+			let
+				ProjectRoot = "C:/Users/ramir/Documents/Testing Projects/data/processed/movie_sentiment",
+				Source = Csv.Document(File.Contents(ProjectRoot & "/data/MovieCAR.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+			in
+				Promoted
+	column title
+		dataType: string
+		sourceColumn: title
+		summarizeBy: none
+	column event_date
+		dataType: dateTime
+		sourceColumn: event_date
+		summarizeBy: none
+	column car_pre
+		dataType: double
+		sourceColumn: car_pre
+		summarizeBy: average
+	column car_post
+		dataType: double
+		sourceColumn: car_post
+		summarizeBy: average

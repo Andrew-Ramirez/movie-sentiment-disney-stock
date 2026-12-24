@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "5cf38b166dc1497d93eb",
+  "position": {
+    "x": 10.0,
+    "y": 10.0,
+    "z": 0,
+    "width": 1260.0,
+    "height": 700.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "MovieCAR.title",
+              "nativeQueryRef": "title",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MovieCAR"
+                    }
+                  },
+                  "Property": "title"
+                }
+              }
+            },
+            {
+              "queryRef": "MovieCAR.event_date",
+              "nativeQueryRef": "event_date",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MovieCAR"
+                    }
+                  },
+                  "Property": "event_date"
+                }
+              }
+            },
+            {
+              "queryRef": "MovieCAR.car_pre",
+              "nativeQueryRef": "car_pre",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MovieCAR"
+                    }
+                  },
+                  "Property": "car_pre"
+                }
+              }
+            },
+            {
+              "queryRef": "MovieCAR.car_post",
+              "nativeQueryRef": "car_post",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "MovieCAR"
+                    }
+                  },
+                  "Property": "car_post"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

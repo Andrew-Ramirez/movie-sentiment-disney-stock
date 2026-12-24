@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "7755df2a13fe48e2ba7d",
+  "position": {
+    "x": 10.0,
+    "y": 10.0,
+    "z": 0,
+    "width": 1260.0,
+    "height": 700.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "StockPrices.ticker",
+              "nativeQueryRef": "ticker",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StockPrices"
+                    }
+                  },
+                  "Property": "ticker"
+                }
+              }
+            },
+            {
+              "queryRef": "StockPrices.trade_date",
+              "nativeQueryRef": "trade_date",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StockPrices"
+                    }
+                  },
+                  "Property": "trade_date"
+                }
+              }
+            },
+            {
+              "queryRef": "StockPrices.close",
+              "nativeQueryRef": "close",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StockPrices"
+                    }
+                  },
+                  "Property": "close"
+                }
+              }
+            },
+            {
+              "queryRef": "StockPrices.adj_close",
+              "nativeQueryRef": "adj_close",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StockPrices"
+                    }
+                  },
+                  "Property": "adj_close"
+                }
+              }
+            },
+            {
+              "queryRef": "StockPrices.volume",
+              "nativeQueryRef": "volume",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StockPrices"
+                    }
+                  },
+                  "Property": "volume"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

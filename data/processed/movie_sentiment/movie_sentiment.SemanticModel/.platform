@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "movie_sentiment"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d15b8f9e-1ce3-4530-b70a-6a139e85a4f0"
+  }
+}

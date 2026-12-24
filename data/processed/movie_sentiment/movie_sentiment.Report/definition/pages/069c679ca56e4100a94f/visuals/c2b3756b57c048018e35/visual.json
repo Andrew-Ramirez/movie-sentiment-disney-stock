@@ -1,0 +1,142 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c2b3756b57c048018e35",
+  "position": {
+    "x": 10.0,
+    "y": 370.0,
+    "z": 0,
+    "width": 620.0,
+    "height": 340.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "DailySentiment.title",
+              "nativeQueryRef": "title",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "title"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.date",
+              "nativeQueryRef": "date",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "date"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.phase",
+              "nativeQueryRef": "phase",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "phase"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.n_records",
+              "nativeQueryRef": "n_records",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "n_records"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.avg_sentiment_score",
+              "nativeQueryRef": "avg_sentiment_score",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "avg_sentiment_score"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.pct_positive",
+              "nativeQueryRef": "pct_positive",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "pct_positive"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.pct_neutral",
+              "nativeQueryRef": "pct_neutral",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "pct_neutral"
+                }
+              }
+            },
+            {
+              "queryRef": "DailySentiment.pct_negative",
+              "nativeQueryRef": "pct_negative",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailySentiment"
+                    }
+                  },
+                  "Property": "pct_negative"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

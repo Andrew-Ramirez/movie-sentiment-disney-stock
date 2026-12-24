@@ -1,0 +1,7 @@
+analysis_name,parameter,estimate,p_value,ci_lower,ci_upper,n_obs,is_significant,notes
+h1_pre_sentiment_vs_car,pre-release sentiment vs pre-window CAR,0.6296206654529506,0.09435128818792948,-0.1349234375305397,0.924235350695456,8,0,Pearson correlation; small n makes p-values unstable. | Holm-Bonferroni adjusted p=0.2831; significant after correction: False.
+pre_window_car_vs_zero,"mean CAR, pre-release window",0.0516859599305978,0.0034699138124415587,0.02341058738832338,0.07996133247287221,8,1,Holm-Bonferroni adjusted p=0.0139; significant after correction: True.
+pre_window_car_bootstrap,bootstrapped 95% CI of mean CAR (pre),0.0516859599305978,,0.02953966889644171,0.07362521655524512,8,0,Bootstrap CI resampling movies.
+h2_post_sentiment_vs_car,post-release sentiment vs post-window CAR,0.351673114045187,0.3533651595754966,-0.40767110535586587,0.8234749891828269,9,0,Pearson correlation; small n makes p-values unstable. | Holm-Bonferroni adjusted p=0.5858; significant after correction: False.
+post_window_car_vs_zero,"mean CAR, post-release window",0.021986627350208707,0.29291796586222385,-0.023052196700266103,0.06702545140068351,9,0,Holm-Bonferroni adjusted p=0.5858; significant after correction: False.
+post_window_car_bootstrap,bootstrapped 95% CI of mean CAR (post),0.021986627350208707,,-0.012419847869619178,0.058636401114783375,9,0,Bootstrap CI resampling movies.

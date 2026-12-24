@@ -1,0 +1,11 @@
+model movie_sentiment
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+ref table Movies
+ref table DailySentiment
+ref table SentimentRecords
+ref table StockPrices
+ref table EventWindows
+ref table StatisticalResults
+ref table MovieCAR

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "2c94797371064367840e",
+  "position": {
+    "x": 10.0,
+    "y": 10.0,
+    "z": 0,
+    "width": 620.0,
+    "height": 340.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "Movies.title",
+              "nativeQueryRef": "title",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "title"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.pre_sentiment",
+              "nativeQueryRef": "pre_sentiment",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "pre_sentiment"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.post_sentiment",
+              "nativeQueryRef": "post_sentiment",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "post_sentiment"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

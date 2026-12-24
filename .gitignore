@@ -1,0 +1,22 @@
+# Secrets / env
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Collected raw data (can be large, re-downloadable)
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed outputs. The Power BI project, Excel workbook and standalone HTML
+# dashboard are all committed so reviewers can open them without running the
+# pipeline.
+# data/processed/dashboard.html
+
+# The SQLite database is committed (small, and lets reviewers inspect the
+# populated data without rerunning collection).
+# database/*.db
+
+# Model caches / notebooks
+.ipynb_checkpoints/
+reports/*.pkl

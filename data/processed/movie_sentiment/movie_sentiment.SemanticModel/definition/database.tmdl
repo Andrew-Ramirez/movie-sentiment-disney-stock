@@ -1,0 +1,3 @@
+database movie_sentiment
+	compatibilityLevel: 1600
+	compatibilityMode: powerBI

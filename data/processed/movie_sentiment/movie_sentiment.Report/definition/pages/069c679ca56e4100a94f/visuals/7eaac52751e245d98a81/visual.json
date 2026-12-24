@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "7eaac52751e245d98a81",
+  "position": {
+    "x": 650.0,
+    "y": 10.0,
+    "z": 0,
+    "width": 620.0,
+    "height": 700.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "SentimentRecords.title",
+              "nativeQueryRef": "title",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SentimentRecords"
+                    }
+                  },
+                  "Property": "title"
+                }
+              }
+            },
+            {
+              "queryRef": "SentimentRecords.platform",
+              "nativeQueryRef": "platform",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SentimentRecords"
+                    }
+                  },
+                  "Property": "platform"
+                }
+              }
+            },
+            {
+              "queryRef": "SentimentRecords.phase",
+              "nativeQueryRef": "phase",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SentimentRecords"
+                    }
+                  },
+                  "Property": "phase"
+                }
+              }
+            },
+            {
+              "queryRef": "SentimentRecords.sentiment_label",
+              "nativeQueryRef": "sentiment_label",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SentimentRecords"
+                    }
+                  },
+                  "Property": "sentiment_label"
+                }
+              }
+            },
+            {
+              "queryRef": "SentimentRecords.sentiment_score",
+              "nativeQueryRef": "sentiment_score",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SentimentRecords"
+                    }
+                  },
+                  "Property": "sentiment_score"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

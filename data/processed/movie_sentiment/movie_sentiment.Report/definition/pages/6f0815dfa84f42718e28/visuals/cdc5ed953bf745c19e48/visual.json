@@ -1,0 +1,142 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "cdc5ed953bf745c19e48",
+  "position": {
+    "x": 10.0,
+    "y": 10.0,
+    "z": 0,
+    "width": 1260.0,
+    "height": 700.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "StatisticalResults.analysis_name",
+              "nativeQueryRef": "analysis_name",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "analysis_name"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.parameter",
+              "nativeQueryRef": "parameter",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "parameter"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.estimate",
+              "nativeQueryRef": "estimate",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "estimate"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.p_value",
+              "nativeQueryRef": "p_value",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "p_value"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.ci_lower",
+              "nativeQueryRef": "ci_lower",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "ci_lower"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.ci_upper",
+              "nativeQueryRef": "ci_upper",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "ci_upper"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.n_obs",
+              "nativeQueryRef": "n_obs",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "n_obs"
+                }
+              }
+            },
+            {
+              "queryRef": "StatisticalResults.is_significant",
+              "nativeQueryRef": "is_significant",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "StatisticalResults"
+                    }
+                  },
+                  "Property": "is_significant"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

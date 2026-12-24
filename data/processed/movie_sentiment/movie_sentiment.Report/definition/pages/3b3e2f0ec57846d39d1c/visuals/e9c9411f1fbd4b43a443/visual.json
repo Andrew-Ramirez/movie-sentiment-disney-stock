@@ -1,0 +1,142 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "e9c9411f1fbd4b43a443",
+  "position": {
+    "x": 10.0,
+    "y": 10.0,
+    "z": 0,
+    "width": 1260.0,
+    "height": 700.0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "queryRef": "Movies.title",
+              "nativeQueryRef": "title",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "title"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.studio",
+              "nativeQueryRef": "studio",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "studio"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.genre",
+              "nativeQueryRef": "genre",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "genre"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.global_release_date",
+              "nativeQueryRef": "global_release_date",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "global_release_date"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.pre_sentiment",
+              "nativeQueryRef": "pre_sentiment",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "pre_sentiment"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.post_sentiment",
+              "nativeQueryRef": "post_sentiment",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "post_sentiment"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.pre_posts",
+              "nativeQueryRef": "pre_posts",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "pre_posts"
+                }
+              }
+            },
+            {
+              "queryRef": "Movies.post_posts",
+              "nativeQueryRef": "post_posts",
+              "active": true,
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Movies"
+                    }
+                  },
+                  "Property": "post_posts"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

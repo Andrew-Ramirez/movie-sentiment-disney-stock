@@ -1,0 +1,46 @@
+table StatisticalResults
+	partition StatisticalResults = m
+		mode: import
+		source =
+			let
+				ProjectRoot = "C:/Users/ramir/Documents/Testing Projects/data/processed/movie_sentiment",
+				Source = Csv.Document(File.Contents(ProjectRoot & "/data/StatisticalResults.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+			in
+				Promoted
+	column analysis_name
+		dataType: string
+		sourceColumn: analysis_name
+		summarizeBy: none
+	column parameter
+		dataType: string
+		sourceColumn: parameter
+		summarizeBy: none
+	column estimate
+		dataType: double
+		sourceColumn: estimate
+		summarizeBy: average
+	column p_value
+		dataType: double
+		sourceColumn: p_value
+		summarizeBy: average
+	column ci_lower
+		dataType: double
+		sourceColumn: ci_lower
+		summarizeBy: average
+	column ci_upper
+		dataType: double
+		sourceColumn: ci_upper
+		summarizeBy: average
+	column n_obs
+		dataType: int64
+		sourceColumn: n_obs
+		summarizeBy: sum
+	column is_significant
+		dataType: int64
+		sourceColumn: is_significant
+		summarizeBy: sum
+	column notes
+		dataType: string
+		sourceColumn: notes
+		summarizeBy: none

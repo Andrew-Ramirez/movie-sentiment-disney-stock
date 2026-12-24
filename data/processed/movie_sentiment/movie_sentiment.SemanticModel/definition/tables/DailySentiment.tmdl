@@ -1,0 +1,46 @@
+table DailySentiment
+	partition DailySentiment = m
+		mode: import
+		source =
+			let
+				ProjectRoot = "C:/Users/ramir/Documents/Testing Projects/data/processed/movie_sentiment",
+				Source = Csv.Document(File.Contents(ProjectRoot & "/data/DailySentiment.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+			in
+				Promoted
+	column title
+		dataType: string
+		sourceColumn: title
+		summarizeBy: none
+	column studio
+		dataType: string
+		sourceColumn: studio
+		summarizeBy: none
+	column date
+		dataType: dateTime
+		sourceColumn: date
+		summarizeBy: none
+	column phase
+		dataType: string
+		sourceColumn: phase
+		summarizeBy: none
+	column n_records
+		dataType: int64
+		sourceColumn: n_records
+		summarizeBy: sum
+	column avg_sentiment_score
+		dataType: double
+		sourceColumn: avg_sentiment_score
+		summarizeBy: average
+	column pct_positive
+		dataType: double
+		sourceColumn: pct_positive
+		summarizeBy: average
+	column pct_neutral
+		dataType: double
+		sourceColumn: pct_neutral
+		summarizeBy: average
+	column pct_negative
+		dataType: double
+		sourceColumn: pct_negative
+		summarizeBy: average

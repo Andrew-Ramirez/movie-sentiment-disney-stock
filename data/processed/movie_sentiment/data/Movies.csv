@@ -1,0 +1,11 @@
+movie_id,title,studio,genre,global_release_date,is_re_release,pre_posts,post_posts,pre_sentiment,post_sentiment
+3,Avengers: Doomsday,Marvel Studios,"Science Fiction, Action, Adventure",2026-12-16,0,0,349,,-0.07449856733524356
+5,Behemoth!,Searchlight Pictures,"Music, Drama",2026-12-02,0,29,56,0.2413793103448276,0.16071428571428573
+4,Diary of a Wimpy Kid Christmas: The Getaway,Walt Disney Animation Studios,"Animation, Comedy, Family",2026-12-04,0,22,14,0.045454545454545456,0.2857142857142857
+7,Everest: The Other Side,Walt Disney Pictures,Documentary,2026-10-29,0,12,30,-0.4166666666666667,0.0
+10,LEGO Star Wars: The Mandalorian,Lucasfilm,"Animation, Science Fiction, Adventure, Family, Action",2026-09-02,0,21,8,0.09523809523809523,-0.125
+9,Spidey and the Avengers: Halloween Team-Up!,Marvel Studios,"Animation, Adventure, Fantasy, Family",2026-09-24,0,0,0,,
+12,Super Troopers 3,Searchlight Pictures,"Comedy, Crime, Mystery",2026-08-06,0,50,51,0.16,0.0784313725490196
+11,The Dog Stars,20th Century Studios,"Action, Thriller, Science Fiction",2026-08-26,0,97,169,-0.13402061855670103,-0.05325443786982249
+8,Whalefall,20th Century Studios,"Thriller, Drama, Horror",2026-10-14,0,106,172,-0.27358490566037735,-0.22674418604651161
+6,Wild Horse Nine,Searchlight Pictures,"Comedy, Crime, Thriller",2026-10-30,0,18,86,0.05555555555555555,0.5348837209302325

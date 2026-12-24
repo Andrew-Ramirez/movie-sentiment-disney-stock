@@ -1,0 +1,50 @@
+table Movies
+	partition Movies = m
+		mode: import
+		source =
+			let
+				ProjectRoot = "C:/Users/ramir/Documents/Testing Projects/data/processed/movie_sentiment",
+				Source = Csv.Document(File.Contents(ProjectRoot & "/data/Movies.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+			in
+				Promoted
+	column movie_id
+		dataType: int64
+		sourceColumn: movie_id
+		summarizeBy: sum
+	column title
+		dataType: string
+		sourceColumn: title
+		summarizeBy: none
+	column studio
+		dataType: string
+		sourceColumn: studio
+		summarizeBy: none
+	column genre
+		dataType: string
+		sourceColumn: genre
+		summarizeBy: none
+	column global_release_date
+		dataType: dateTime
+		sourceColumn: global_release_date
+		summarizeBy: none
+	column is_re_release
+		dataType: int64
+		sourceColumn: is_re_release
+		summarizeBy: sum
+	column pre_posts
+		dataType: int64
+		sourceColumn: pre_posts
+		summarizeBy: sum
+	column post_posts
+		dataType: int64
+		sourceColumn: post_posts
+		summarizeBy: sum
+	column pre_sentiment
+		dataType: double
+		sourceColumn: pre_sentiment
+		summarizeBy: average
+	column post_sentiment
+		dataType: double
+		sourceColumn: post_sentiment
+		summarizeBy: average
